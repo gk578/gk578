@@ -118,7 +118,7 @@ Committed to continuous professional development, strengthening technical capabi
 ## CONNECT
 ---
 
-**LinkedIn:** [LinkedIn Profile](YOUR_LINKEDIN_URL)  
+**LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/gurpreet-kaur-9a5963398/)  
 **GitHub:** [GitHub Profile](YOUR_GITHUB_URL)  
 **Portfolio:** [Portfolio Website](YOUR_PORTFOLIO_URL)
 
